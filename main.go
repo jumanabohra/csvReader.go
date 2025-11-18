@@ -25,9 +25,8 @@ func main() {
 			inverComflag = true
 		}
 
-		// fmt.Println("value of i before if", i)
 		if file[i] == ',' && i < len(file) {
-			// fmt.Println("value of start, i", start, i)
+
 			fmt.Println(string(file[start:i]))
 			if i+1 < len(file) {
 				start = i + 1
